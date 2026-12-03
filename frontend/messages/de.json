@@ -1,0 +1,416 @@
+{
+  "Navbar": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "work": "Projekte",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "cta": "Projekt starten",
+    "faq": "FAQ",
+    "whyVista": "Warum Vista",
+    "process": "Unser Prozess"
+  },
+  "Hero": {
+    "eyebrow": "DIGITALE LÖSUNGEN MIT KI",
+    "title": "Machen Sie Ihre Marke unübersehbar",
+    "description": "Wir erstellen hochwertige visuelle Inhalte für Marken – von professioneller Produktfotografie über cineastische Videos bis hin zu kompletten Werbekampagnen.",
+    "primaryCta": "Projekt starten",
+    "secondaryCta": "Projekte entdecken",
+    "availability": "Offen für ausgewählte Projekte",
+    "visualLabel": "Von Ideen zu Wirkung",
+    "visualCaption": "Design · Technologie · Intelligenz",
+    "statLabel": "Unser Fokus",
+    "statValue": "Digitales Wachstum",
+    "floatingLabel": "Mit einem klaren Ziel entwickelt",
+    "floatingValue": "Bereit für das, was kommt.",
+    "footerTagline": "DIGITALES DENKEN. ECHTE WIRKUNG.",
+    "discover": "Unsere Leistungen entdecken"
+  },
+  "Services": {
+    "eyebrow": "UNSER ANGEBOT",
+    "title": "Kreative Inhalte, abgestimmt auf Ihre Marke",
+    "description": "Von Produktfotografie und Werbevideos bis hin zu Immobilienvisualisierungen und digitalen Erlebnissen – wir gestalten Inhalte, die darauf abgestimmt sind, wie sich Ihr Unternehmen präsentieren möchte.",
+    "inquireAbout": "{service} besprechen",
+    "webDevelopment": {
+      "title": "Webentwicklung",
+      "description": "Leistungsstarke Websites und skalierbare digitale Produkte, ausgerichtet auf Ihre Geschäftsziele.",
+      "imageAlt": "Webentwicklungsservice"
+    },
+    "animationStorytelling": {
+      "title": "Animation & Storytelling",
+      "description": "Fesselnde Animationen und ausdrucksstarkes visuelles Storytelling, die Ideen zum Leben erwecken, Ihre Markenbotschaft vermitteln und unvergessliche Erlebnisse schaffen.",
+      "imageAlt": "Service für Animation, Motion Design und visuelles Storytelling"
+    },
+    "uiUxDesign": {
+      "title": "UI/UX-Design",
+      "description": "Intuitive, durchdachte Oberflächen, die komplexe Ideen in mühelose Nutzererlebnisse verwandeln.",
+      "imageAlt": "UI- und UX-Designservice"
+    },
+    "aiAutomation": {
+      "title": "KI und Automatisierung",
+      "description": "Intelligente Lösungen und automatisierte Abläufe, die Routinearbeit reduzieren und neue Möglichkeiten eröffnen.",
+      "imageAlt": "Service für KI und Workflow-Automatisierung"
+    },
+    "seoMarketing": {
+      "title": "SEO und digitales Marketing",
+      "description": "Datengestützte Strategien für bessere Sichtbarkeit in Suchmaschinen, relevante Zielgruppen und nachhaltiges Wachstum.",
+      "imageAlt": "Service für SEO und digitales Marketing"
+    },
+    "itConsulting": {
+      "title": "IT-Beratung",
+      "description": "Praktische Technologiestrategien und technische Beratung für fundierte Geschäftsentscheidungen.",
+      "imageAlt": "IT-Beratungsservice"
+    },
+    "contentCreation": {
+      "title": "Content-Erstellung",
+      "description": "Ansprechende, zielgerichtete Inhalte, die den Wert Ihrer Marke vermitteln, Ihre Zielgruppe erreichen und Ihr digitales Wachstum unterstützen.",
+      "imageAlt": "Content-Erstellung als Dienstleistung"
+    }
+  },
+  "Projects": {
+    "eyebrow": "AUSGEWÄHLTE ARBEITEN",
+    "title": "Aus Ideen wird Realität.",
+    "description": "Eine Auswahl digitaler Erlebnisse, geprägt von durchdachtem Design, Engineering und intelligenter Technologie.",
+    "count": "05 ausgewählte Konzepte",
+    "categoriesLabel": "Projektkategorien",
+    "openProject": "Projekt ansehen: {project}",
+    "categories": {
+      "productDesign": "Produktdesign"
+    },
+    "saasDashboard": {
+      "title": "SaaS-Dashboard",
+      "description": "Eine übersichtliche Analyseerfahrung, die komplexe Unternehmensdaten verständlicher und besser nutzbar macht.",
+      "imageAlt": "Konzeptionelle Vorschau einer SaaS-Analyse-Dashboard-Oberfläche."
+    },
+    "ecommercePlatform": {
+      "title": "E-Commerce-Plattform",
+      "description": "Ein durchdachtes Einkaufserlebnis mit intuitiver Navigation, einfacher Produktentdeckung und einer nahtlosen Customer Journey.",
+      "imageAlt": "Konzeptionelle Vorschau eines Online-Shops mit Produkterkundung."
+    },
+    "aiAnalyticsPlatform": {
+      "title": "KI-Analyseplattform",
+      "description": "Ein intelligentes Analysekonzept, das Erkenntnisse und operative Informationen in einer fokussierten Oberfläche bündelt.",
+      "imageAlt": "Konzeptionelle Vorschau einer KI-gestützten Analyseplattform."
+    },
+    "fintechWebApp": {
+      "title": "Fintech-Webanwendung",
+      "description": "Ein Finanzanwendungskonzept mit klarer Datendarstellung, hoher Benutzerfreundlichkeit und fundierten Entscheidungen im Fokus.",
+      "imageAlt": "Konzeptionelle Vorschau einer Fintech-Webanwendung mit übersichtlichen Finanzdaten."
+    },
+    "cta": {
+      "title": "Sie planen ein Projekt?",
+      "description": "Machen wir aus Ihrer nächsten Idee etwas Bedeutungsvolles.",
+      "label": "Kontakt aufnehmen"
+    },
+    "contentCreation": {
+      "title": "Content-Erstellung",
+      "description": "Eine Content-Präsentation mit Fokus auf Brand Storytelling: klare, ansprechende Botschaften, die die Markenidentität vermitteln und die Zielgruppe erreichen.",
+      "imageAlt": "Content-Erstellung mit Fokus auf Markengeschichte und Zielgruppenbindung."
+    }
+  },
+  "WhyChooseUs": {
+    "eyebrow": "WARUM VISTA",
+    "title": "Mehr als digitale Lösungen. Echter Fortschritt.",
+    "description": "Wir verbinden durchdachtes Design, zuverlässiges Engineering und intelligente Automatisierung, damit Unternehmen vorankommen.",
+    "reasons": {
+      "strategy": {
+        "title": "Strategie vor Umsetzung",
+        "description": "Wir verstehen zuerst die geschäftliche Herausforderung und entwickeln dann die passende Lösung, statt Technologie um ihrer selbst willen einzusetzen."
+      },
+      "designEngineering": {
+        "title": "Design trifft Engineering",
+        "description": "Jedes Erlebnis soll hochwertig aussehen, intuitiv funktionieren und auf verschiedenen Geräten zuverlässig bleiben."
+      },
+      "purposefulAI": {
+        "title": "KI mit einem klaren Zweck",
+        "description": "Wir setzen KI und Automatisierung dort ein, wo sie Routinearbeit reduzieren, Abläufe verbessern oder messbaren Mehrwert schaffen."
+      },
+      "growth": {
+        "title": "Für Wachstum entwickelt",
+        "description": "Leistung, Wartbarkeit und zukünftiges Wachstum berücksichtigen wir von Anfang an – nicht erst im Nachhinein."
+      }
+    },
+    "closing": "Sie haben eine Herausforderung, die es zu lösen lohnt?",
+    "cta": "Sprechen wir darüber"
+  },
+  "OurProcess": {
+    "eyebrow": "06 / UNSER PROZESS",
+    "supportingLabel": "VON DER IDEE BIS ZUM LAUNCH",
+    "title": "Ein klarer Prozess. Bessere Ergebnisse.",
+    "description": "Jedes erfolgreiche digitale Produkt beginnt mit den richtigen Fragen, nimmt durch durchdachtes Design Gestalt an und schafft durch sorgfältige Umsetzung echten Mehrwert.",
+    "stageLabel": "PHASE",
+    "stages": {
+      "discover": {
+        "title": "Entdecken",
+        "description": "Bevor wir entscheiden, was wir entwickeln, untersuchen wir Ihre Ziele, Zielgruppe, Herausforderungen und Chancen.",
+        "details": [
+          "Geschäftsziele verstehen.",
+          "Nutzerbedürfnisse und Projektanforderungen ermitteln.",
+          "Problem und Erfolgskriterien definieren."
+        ]
+      },
+      "strategizeDesign": {
+        "title": "Strategie und Design",
+        "description": "Wir legen den Ansatz fest, gestalten das Nutzungserlebnis und schaffen eine klare Richtung, bevor die Entwicklung beginnt.",
+        "details": [
+          "Projektstrategie festlegen.",
+          "Nutzerreisen und Informationsarchitektur planen.",
+          "Visuelle Richtung und technischen Ansatz definieren."
+        ]
+      },
+      "buildValidate": {
+        "title": "Entwickeln und prüfen",
+        "description": "Wir entwickeln, integrieren und verfeinern die Lösung mit Blick auf Leistung, Qualität und Benutzerfreundlichkeit.",
+        "details": [
+          "Die abgestimmte Lösung umsetzen.",
+          "Benötigte Dienste und Systeme integrieren.",
+          "Funktionalität, Barrierefreiheit und Leistung testen."
+        ]
+      },
+      "launchImprove": {
+        "title": "Starten und verbessern",
+        "description": "Wir testen, veröffentlichen und messen die Ergebnisse, um mit dem Wachstum Ihres Unternehmens weitere Verbesserungsmöglichkeiten zu erkennen.",
+        "details": [
+          "Veröffentlichung vorbereiten und prüfen.",
+          "Die Lösung bereitstellen.",
+          "Möglichkeiten zur zukünftigen Optimierung erkennen."
+        ]
+      }
+    },
+    "closing": "Gute Arbeit ist kein Rätsel. Sie wissen, was als Nächstes passiert.",
+    "cta": "Sie planen ein Projekt? Sprechen wir darüber."
+  },
+  "About": {
+    "eyebrow": "ÜBER VISTA",
+    "title": "Technologie ist das Werkzeug. Fortschritt ist das Ziel.",
+    "description": "Vista verbindet Strategie, Design, Engineering und KI, um Unternehmen dabei zu helfen, relevante Probleme zu lösen, bessere digitale Erlebnisse zu schaffen und klar voranzukommen.",
+    "philosophyLabel": "UNSERE PHILOSOPHIE",
+    "philosophyTitle": "Was wirklich zählt, steht im Mittelpunkt.",
+    "principles": {
+      "thinkBeforeBuilding": {
+        "title": "Erst verstehen, dann entwickeln",
+        "description": "Bevor wir entscheiden, was wir bauen, verstehen wir das Problem, die Menschen und die geschäftlichen Ziele."
+      },
+      "makeComplexityUseful": {
+        "title": "Komplexität sinnvoll nutzbar machen",
+        "description": "Wir verwandeln komplexe Technologie in klare, zugängliche Erlebnisse, die den Arbeitsalltag und Entscheidungen erleichtern."
+      },
+      "designForWhatComesNext": {
+        "title": "Für den nächsten Schritt gestalten",
+        "description": "Wir schaffen anpassungsfähige digitale Grundlagen, die sich mit dem Wachstum eines Unternehmens weiterentwickeln können."
+      }
+    },
+    "perspectiveLabel": "WIE WIR ZUSAMMENARBEITEN",
+    "perspectiveTitle": "Eine gemeinsame Perspektive.",
+    "perspectiveDescription": "Webentwicklung, UI/UX-Design, KI-Automatisierung, digitales Marketing und IT-Beratung entfalten ihre Wirkung am besten, wenn sie dasselbe Geschäftsziel unterstützen. Vista verbindet diese Disziplinen zu durchdachten, stimmigen Lösungen für reale Anforderungen.",
+    "closingTitle": "Das nächste Kapitel beginnt mit einem Gespräch.",
+    "closingDescription": "Sie haben eine Herausforderung, die es zu lösen lohnt? Lassen Sie uns gemeinsam herausfinden, was wir entwickeln können.",
+    "cta": "Sprechen wir darüber"
+  },
+  "FAQ": {
+    "eyebrow": "FAQ",
+    "title": "Gute Fragen. Klare Antworten.",
+    "description": "Die Wahl des richtigen digitalen Partners beginnt damit, seine Arbeitsweise zu verstehen. Hier finden Sie einige hilfreiche Informationen für den Einstieg.",
+    "contactPrompt": "Noch eine Frage?",
+    "contactDescription": "Lassen Sie uns darüber sprechen, was Sie entwickeln möchten.",
+    "contactCta": "Sprechen wir",
+    "toggleQuestion": "Antwort ein- oder ausblenden: {question}",
+    "questions": {
+      "services": {
+        "question": "Welche Leistungen bietet Vista an?",
+        "answer": "Vista vereint Webentwicklung, UI/UX-Design, KI und Automatisierung, SEO und digitales Marketing, IT-Beratung sowie Content-Erstellung. Welche Kombination sinnvoll ist, hängt von Ihren Zielen und den Herausforderungen ab, die Sie lösen möchten."
+      },
+      "clients": {
+        "question": "Mit wem arbeitet Vista zusammen?",
+        "answer": "Vista arbeitet mit Unternehmen, die ihre digitale Präsenz verbessern, Abläufe effizienter gestalten oder neue digitale Produkte entwickeln möchten. Am besten beginnen wir damit, Ihre Bedürfnisse und Ziele zu verstehen."
+      },
+      "process": {
+        "question": "Wie beginnt ein Projekt normalerweise?",
+        "answer": "Wir beginnen mit einem Gespräch über Ihre Ziele, Zielgruppe, Rahmenbedingungen und Prioritäten. Anschließend legen wir den Projektumfang und eine praktikable Richtung fest, bevor Design und Entwicklung starten."
+      },
+      "singleService": {
+        "question": "Kann ich Vista auch nur für eine einzelne Leistung beauftragen?",
+        "answer": "Ja. Ein Projekt kann sich auf einen konkreten Bedarf konzentrieren, etwa eine Website, eine UX-Verbesserung oder einen automatisierten Arbeitsablauf. Wenn es bessere Ergebnisse ermöglicht, kombinieren wir auch mehrere Leistungen."
+      },
+      "timeline": {
+        "question": "Wie lange dauert ein Projekt?",
+        "answer": "Der Zeitrahmen hängt von Umfang, Komplexität, Anforderungen und Feedbackprozess ab. Sobald wir Ihren Bedarf verstanden haben, können wir realistische Meilensteine und einen voraussichtlichen Zeitplan skizzieren."
+      },
+      "pricing": {
+        "question": "Was kostet ein Projekt?",
+        "answer": "Die Kosten richten sich nach den gewünschten Ergebnissen, der Komplexität und dem benötigten Support. Sobald der Umfang feststeht, können wir über einen passenden Ansatz und das Budget sprechen."
+      },
+      "earlyIdea": {
+        "question": "Was, wenn ich bisher nur eine Idee und keinen konkreten Plan habe?",
+        "answer": "Das ist ein völlig guter Ausgangspunkt. Wir können das Problem besprechen, das Sie lösen möchten, mögliche Ansätze erkunden und die sinnvollsten nächsten Schritte bestimmen, bevor Sie sich auf ein größeres Projekt festlegen."
+      },
+      "contentCreation": {
+        "question": "Unterstützt Vista auch bei der Content-Erstellung?",
+        "answer": "Ja. Je nach Zielen und Projektumfang kann die Unterstützung Website- und Landingpage-Texte, SEO-orientierte Artikel, Markenbotschaften, Social-Media-Inhalte oder redaktionelle Planung umfassen. Die passenden Leistungen stimmen wir vor Projektbeginn gemeinsam ab."
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "PROJEKT STARTEN",
+    "title": "Sie haben eine Idee? Lassen Sie sie uns gemeinsam umsetzen.",
+    "description": "Ob Sie etwas Neues entwickeln, Bestehendes verbessern oder herausfinden möchten, wie KI Ihrem Unternehmen helfen kann – wir freuen uns, von Ihrem Vorhaben zu hören.",
+    "reassurance": "Sie brauchen noch keinen vollständigen Plan. Erzählen Sie uns von Ihrer Idee, und wir finden gemeinsam die nächsten Schritte.",
+    "closingTitle": "Gute Dinge beginnen mit einem Gespräch.",
+    "closingDescription": "Noch sind nicht alle Details klar? Kein Problem. Erzählen Sie uns von Ihrer Idee, und wir gehen den nächsten Schritt gemeinsam.",
+    "detailsTitle": "Lernen wir uns zunächst kennen.",
+    "name": "Vollständiger Name",
+    "email": "Geschäftliche E-Mail",
+    "company": "Unternehmen oder Organisation",
+    "website": "Website-URL",
+    "servicesTitle": "Woran möchten Sie arbeiten?",
+    "servicesDescription": "Wählen Sie beliebig viele Optionen aus. So verstehen wir besser, wie wir helfen können.",
+    "services": {
+      "web": "Webentwicklung",
+      "design": "UI/UX-Design",
+      "ai": "KI und Automatisierung",
+      "seo": "SEO und digitales Marketing",
+      "consulting": "IT-Beratung",
+      "other": "Etwas anderes",
+      "contentCreation": "Content-Erstellung"
+    },
+    "otherService": "Was haben Sie sonst im Sinn?",
+    "projectTitle": "Erzählen Sie uns etwas über Ihr Projekt.",
+    "projectDescriptionHelp": "Eine grobe Idee reicht. Wir helfen Ihnen, die nächsten Schritte zu finden.",
+    "projectDescriptionLabel": "Was möchten Sie entwickeln, verbessern oder lösen?",
+    "projectPlaceholder": "Erzählen Sie von Ihrer Idee, Ihrer Herausforderung oder Ihrem gewünschten Ergebnis...",
+    "stageTitle": "Wo stehen Sie gerade?",
+    "stageDescription": "So können wir besser einschätzen, welche Unterstützung sinnvoll ist.",
+    "stages": {
+      "exploring": {
+        "label": "Erst einmal erkunden",
+        "description": "Ich habe eine Idee und möchte die Möglichkeiten verstehen."
+      },
+      "defining": {
+        "label": "Idee konkretisieren",
+        "description": "Ich kenne das Problem, brauche aber Hilfe bei der Lösung."
+      },
+      "ready": {
+        "label": "Bereit loszulegen",
+        "description": "Die Richtung ist klar, und ich möchte starten."
+      },
+      "improving": {
+        "label": "Bestehende Lösung verbessern",
+        "description": "Ich möchte etwas Bestehendes verbessern oder erweitern."
+      }
+    },
+    "supportTitle": "Welche Unterstützung wäre am hilfreichsten?",
+    "support": {
+      "strategy": "Strategie und Planung",
+      "design": "Design und Nutzererlebnis",
+      "development": "Entwicklung und Umsetzung",
+      "automation": "Automatisierung und KI-Integration",
+      "growth": "Wachstum, SEO und digitales Marketing",
+      "ongoing": "Kontinuierliche Verbesserung und Support",
+      "unsure": "Noch nicht sicher"
+    },
+    "budgetTitle": "Haben Sie ein Budget im Sinn?",
+    "budgetDescription": "Eine Schätzung hilft uns, einen passenden Ansatz vorzuschlagen.",
+    "budgets": {
+      "under5k": "Unter 5.000 € (editierbares Beispiel)",
+      "5to15k": "5.000–15.000 € (editierbares Beispiel)",
+      "15to30k": "15.000–30.000 € (editierbares Beispiel)",
+      "30kplus": "Über 30.000 € (editierbares Beispiel)",
+      "unsure": "Noch nicht sicher",
+      "preferNot": "Möchte ich nicht angeben",
+      "custom": "Eigenen Betrag eingeben"
+    },
+    "budgetCustomLabel": "Ihr Budget",
+    "budgetCustomPlaceholder": "z. B. 2.000 USD oder 2.000.000 Toman",
+    "budgetNote": "Dies sind nur Beispielbereiche, keine offiziellen Vista-Preise. Bitte vor dem Start anpassen.",
+    "timelineTitle": "Wann möchten Sie beginnen?",
+    "timelines": {
+      "asap": "So bald wie möglich",
+      "month": "Im nächsten Monat",
+      "oneToThreeMonths": "In 1–3 Monaten",
+      "exploring": "Ich informiere mich erst einmal",
+      "flexible": "Kein fester Zeitplan"
+    },
+    "additionalTitle": "Gibt es noch etwas, das wir wissen sollten?",
+    "additionalPlaceholder": "Weitere Informationen, Anforderungen oder Fragen...",
+    "submit": "Projektanfrage senden",
+    "submissionNote": "Ihre Angaben bleiben in diesem Formular. Der Versand ist erst möglich, wenn ein sicherer Kontaktdienst eingerichtet wurde.",
+    "errors": {
+      "required": "Dieses Feld ist erforderlich.",
+      "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "url": "Bitte geben Sie eine gültige URL mit http:// oder https:// ein.",
+      "summary": "Bitte prüfen Sie die markierten Felder."
+    },
+    "submissionUnavailable": "Das Formular ist gültig, aber der sichere Nachrichtenversand ist noch nicht eingerichtet. Ihre Angaben wurden nicht gesendet.",
+    "footerNavigation": "Footer-Navigation",
+    "copyright": "Alle Rechte vorbehalten.",
+    "backToTop": "Nach oben"
+  },
+  "Metadata": {
+    "title": "Vista — Webentwicklung, KI, SEO und Content-Erstellung",
+    "description": "Vista unterstützt Unternehmen mit Webentwicklung, UI/UX-Design, KI und Automatisierung, SEO und digitalem Marketing, IT-Beratung und zielgerichteter Content-Erstellung.",
+    "keywords": [
+      "Vista",
+      "Webentwicklung",
+      "UI/UX-Design",
+      "KI-Automatisierung",
+      "SEO",
+      "digitales Marketing",
+      "IT-Beratung",
+      "Content-Erstellung",
+      "Website-Texte",
+      "SEO-Inhalte",
+      "Social-Media-Inhalte"
+    ],
+    "services": [
+      "Webentwicklung",
+      "UI/UX-Design",
+      "KI und Automatisierung",
+      "SEO und digitales Marketing",
+      "IT-Beratung",
+      "Content-Erstellung"
+    ]
+  },
+  "FromConstructionToVisualExperience": {
+    "eyebrow": "ARCHITEKTONISCHE VISUALISIERUNG",
+    "title": "Vom Bau zur visuellen Erlebniswelt",
+    "description": "Wir verwandeln einfache Baustellenfotos in beeindruckende Architekturvisualisierungen. Von fotorealistischen Innen- und Außenansichten bis hin zu immersiven 3D-Animationen und cineastischen Videos erwecken wir Ihre architektonische Vision zum Leben – noch bevor das Projekt fertiggestellt ist.",
+    "imageAlt": "Architekturvisualisierung auf Grundlage eines Baustellenfotos.",
+    "imagePlaceholder": "Bildpfad der Architekturvisualisierung einfügen",
+    "services": {
+      "architecturalRenders": {
+        "title": "Architekturrenderings",
+        "description": "Fotorealistische Innen- und Außenvisualisierungen, die das volle Potenzial einer Immobilie zeigen."
+      },
+      "threeDVisualization": {
+        "title": "3D-Visualisierung",
+        "description": "Detaillierte Architekturvisualisierungen, die Räume verständlich machen, bevor der Bau abgeschlossen ist."
+      },
+      "threeDAnimations": {
+        "title": "3D-Animationen",
+        "description": "Immersive Architekturanimationen und Rundgänge, die Räume lebendig werden lassen."
+      },
+      "cinematicVideos": {
+        "title": "Cineastische Videos",
+        "description": "Professionelle Immobilienvideos zur Präsentation, Bewerbung und Vermarktung von Architekturprojekten."
+      }
+    }
+  },
+  "FromInputToCampaign": {
+    "eyebrow": "VOM INPUT ZUR KAMPAGNE",
+    "title": "Ein Produkt. Vielfältige kreative Möglichkeiten.",
+    "description": "Alles beginnt mit einigen Produktfotos. Wir entwickeln die kreative Richtung und verwandeln sie in ein abgestimmtes Set aus Kampagnenmotiven, Lifestyle-Bildern und Kurzvideos.",
+    "cta": "Mit Vista starten",
+    "imageAlt": "Ein einzelnes Produktbild, das die kreative Vorher-Nachher-Transformation zeigt.",
+    "imagePlaceholder": "URL des Vorher-Nachher-Bildes einfügen",
+    "visualLabel": "DIE KREATIVE VERWANDLUNG"
+  },
+  "SelectedWorks2": {
+    "eyebrow": "AUSGEWÄHLTE ARBEITEN",
+    "title": "Ein Einblick in unsere Arbeit.",
+    "description": "Entdecken Sie eine Auswahl visueller Geschichten und kreativer Arbeiten von Vista – geprägt von Bewegung und Details.",
+    "openVideo": "Ausgewählte Arbeit {number} abspielen",
+    "closeVideo": "Video schließen",
+    "dialogLabel": "Ausgewählte Arbeit {number}",
+    "playPreview": "Vorschau abspielen"
+  }
+}

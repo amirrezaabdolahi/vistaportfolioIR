@@ -1,0 +1,416 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "services": "Services",
+    "work": "Our Work",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Start a Project",
+    "faq": "FAQ",
+    "whyVista": "Why Vista",
+    "process": "Our Process"
+  },
+  "Hero": {
+    "eyebrow": "AI-POWERED DIGITAL SOLUTIONS",
+    "title": "Make your brand impossible to overlook",
+    "description": "We create premium visual content for brands — from product imagery to cinematic videos and complete advertising campaigns.",
+    "primaryCta": "Start a Project",
+    "secondaryCta": "Explore Our Work",
+    "availability": "Available for selected projects",
+    "visualLabel": "Ideas into impact",
+    "visualCaption": "Design · Technology · Intelligence",
+    "statLabel": "What we focus on",
+    "statValue": "Digital growth",
+    "floatingLabel": "Built with purpose",
+    "floatingValue": "Made for what's next.",
+    "footerTagline": "DIGITAL THINKING. REAL-WORLD IMPACT.",
+    "discover": "Discover what we do"
+  },
+  "Services": {
+    "eyebrow": "WHAT WE DO",
+    "title": "Creative content, built around your brand",
+    "description": "From product imagery and campaign videos to property visuals and digital experiences, we create content designed around how your business needs to show up.",
+    "inquireAbout": "Discuss {service}",
+    "webDevelopment": {
+      "title": "Web Development",
+      "description": "High-performance websites and scalable digital products built around your business goals.",
+      "imageAlt": "Web development service"
+    },
+    "animationStorytelling": {
+      "title": "Animation & Storytelling",
+      "description": "Engaging animations and compelling visual stories that bring ideas to life, communicate your brand’s message, and create memorable experiences.",
+      "imageAlt": "Animation, motion design, and visual storytelling service"
+    },
+    "uiUxDesign": {
+      "title": "UI/UX Design",
+      "description": "Intuitive, thoughtful interfaces that turn complex ideas into effortless user experiences.",
+      "imageAlt": "UI and UX design service"
+    },
+    "aiAutomation": {
+      "title": "AI & Automation",
+      "description": "Intelligent solutions and automated workflows that reduce repetitive work and unlock new possibilities.",
+      "imageAlt": "AI and workflow automation service"
+    },
+    "seoMarketing": {
+      "title": "SEO & Digital Marketing",
+      "description": "Data-informed strategies that improve search visibility, attract relevant audiences, and support sustainable growth.",
+      "imageAlt": "SEO and digital marketing service"
+    },
+    "itConsulting": {
+      "title": "IT Consulting",
+      "description": "Practical technology strategy and technical guidance to help businesses make informed decisions.",
+      "imageAlt": "IT consulting service"
+    },
+    "contentCreation": {
+      "title": "Content Creation",
+      "description": "Engaging, purposeful content that communicates your brand’s value, connects with your audience, and supports your digital growth.",
+      "imageAlt": "Content creation service"
+    }
+  },
+  "Projects": {
+    "eyebrow": "SELECTED WORK",
+    "title": "Ideas made real.",
+    "description": "A selection of digital experiences shaped by thoughtful design, engineering, and intelligent technology.",
+    "count": "05 selected concepts",
+    "categoriesLabel": "Project categories",
+    "openProject": "View project: {project}",
+    "categories": {
+      "productDesign": "Product Design"
+    },
+    "saasDashboard": {
+      "title": "SaaS Dashboard",
+      "description": "A streamlined analytics experience designed to make complex business data easier to understand and act on.",
+      "imageAlt": "Concept preview of a SaaS analytics dashboard interface."
+    },
+    "ecommercePlatform": {
+      "title": "E-commerce Platform",
+      "description": "A considered digital shopping experience focused on intuitive navigation, product discovery, and a seamless customer journey.",
+      "imageAlt": "Concept preview of an e-commerce storefront and product discovery experience."
+    },
+    "aiAnalyticsPlatform": {
+      "title": "AI Analytics Platform",
+      "description": "An intelligent analytics concept that brings insights and operational information into one focused interface.",
+      "imageAlt": "Concept preview of an AI-powered analytics platform interface."
+    },
+    "fintechWebApp": {
+      "title": "Fintech Web Application",
+      "description": "A finance-focused application concept built around clear data presentation, usability, and informed decision-making.",
+      "imageAlt": "Concept preview of a fintech web application with clear financial data."
+    },
+    "cta": {
+      "title": "Have a project in mind?",
+      "description": "Let's turn your next idea into something meaningful.",
+      "label": "Let's talk"
+    },
+    "contentCreation": {
+      "title": "Content Creation",
+      "description": "A content showcase focused on brand storytelling—shaping clear, engaging messages that express a brand’s voice and connect with its audience.",
+      "imageAlt": "Content creation showcase illustrating brand storytelling and audience engagement."
+    }
+  },
+  "WhyChooseUs": {
+    "eyebrow": "WHY VISTA",
+    "title": "Not just digital solutions. Real progress.",
+    "description": "We combine thoughtful design, reliable engineering, and intelligent automation to help businesses move forward.",
+    "reasons": {
+      "strategy": {
+        "title": "Strategy before execution",
+        "description": "We understand the business problem first, then build the right solution instead of adding technology for its own sake."
+      },
+      "designEngineering": {
+        "title": "Design meets engineering",
+        "description": "Every experience is designed to look polished, feel intuitive, and work reliably across devices."
+      },
+      "purposefulAI": {
+        "title": "AI with a purpose",
+        "description": "We use automation and AI where they can reduce repetitive work, improve workflows, or create measurable value."
+      },
+      "growth": {
+        "title": "Built to grow",
+        "description": "We consider performance, maintainability, and future growth from the beginning—not as afterthoughts."
+      }
+    },
+    "closing": "Have a challenge worth solving?",
+    "cta": "Let's talk"
+  },
+  "OurProcess": {
+    "eyebrow": "06 / OUR PROCESS",
+    "supportingLabel": "FROM IDEA TO LAUNCH",
+    "title": "A clear process. Better outcomes.",
+    "description": "Every successful digital product starts with the right questions, takes shape through thoughtful design, and becomes valuable through careful execution.",
+    "stageLabel": "STAGE",
+    "stages": {
+      "discover": {
+        "title": "Discover",
+        "description": "We explore your goals, audience, challenges, and opportunities before deciding what to build.",
+        "details": [
+          "Understand business objectives.",
+          "Identify user needs and project requirements.",
+          "Define the problem and success criteria."
+        ]
+      },
+      "strategizeDesign": {
+        "title": "Strategize & Design",
+        "description": "We define the approach, map the experience, and create a clear direction before development begins.",
+        "details": [
+          "Establish the project strategy.",
+          "Map user journeys and information architecture.",
+          "Define the visual direction and technical approach."
+        ]
+      },
+      "buildValidate": {
+        "title": "Build & Validate",
+        "description": "We develop, integrate, and refine the solution with attention to performance, quality, and usability.",
+        "details": [
+          "Implement the agreed solution.",
+          "Integrate the required services and systems.",
+          "Test functionality, accessibility, and performance."
+        ]
+      },
+      "launchImprove": {
+        "title": "Launch & Improve",
+        "description": "We test, deploy, measure results, and identify opportunities to improve as your business grows.",
+        "details": [
+          "Prepare and verify the release.",
+          "Deploy the solution.",
+          "Identify opportunities for future optimization."
+        ]
+      }
+    },
+    "closing": "Good work isn't a mystery. You know what happens next.",
+    "cta": "Have a project in mind? Let's talk."
+  },
+  "About": {
+    "eyebrow": "ABOUT VISTA",
+    "title": "Technology is the tool. Progress is the purpose.",
+    "description": "Vista brings strategy, design, engineering, and AI together to help businesses solve meaningful problems, create better digital experiences, and move forward with clarity.",
+    "philosophyLabel": "OUR PHILOSOPHY",
+    "philosophyTitle": "Built around what matters.",
+    "principles": {
+      "thinkBeforeBuilding": {
+        "title": "Think before building",
+        "description": "We start by understanding the problem, the people, and the business goals before deciding what to build."
+      },
+      "makeComplexityUseful": {
+        "title": "Make complexity useful",
+        "description": "We turn complex technology into clear, accessible experiences that make everyday work and decisions easier."
+      },
+      "designForWhatComesNext": {
+        "title": "Design for what comes next",
+        "description": "We build with adaptability in mind, creating digital foundations that can evolve as businesses grow."
+      }
+    },
+    "perspectiveLabel": "HOW WE CONNECT THE DOTS",
+    "perspectiveTitle": "One connected perspective.",
+    "perspectiveDescription": "Web development, UI/UX design, AI automation, digital marketing, and IT consulting work best when they support the same business objective. Vista brings these disciplines together to create solutions that are purposeful, coherent, and built for real-world needs.",
+    "closingTitle": "Your next chapter starts with a conversation.",
+    "closingDescription": "Have a challenge worth solving? Let's explore what we can build together.",
+    "cta": "Let's talk"
+  },
+  "FAQ": {
+    "eyebrow": "FAQ",
+    "title": "Good questions. Clear answers.",
+    "description": "Choosing the right digital partner starts with understanding how they work. Here are a few things worth knowing before we begin.",
+    "contactPrompt": "Still have a question?",
+    "contactDescription": "Let's discuss what you're looking to build.",
+    "contactCta": "Let's talk",
+    "toggleQuestion": "Toggle answer: {question}",
+    "questions": {
+      "services": {
+        "question": "What services does Vista offer?",
+        "answer": "Vista brings together web development, UI/UX design, AI and automation, SEO and digital marketing, IT consulting, and content creation. The right combination depends on your goals and the challenges you're trying to solve."
+      },
+      "clients": {
+        "question": "Who does Vista work with?",
+        "answer": "Vista works with businesses looking to improve their digital presence, streamline operations, or develop new digital products. The best starting point is understanding your needs and objectives."
+      },
+      "process": {
+        "question": "How does a project usually begin?",
+        "answer": "We start with a conversation about your goals, audience, constraints, and priorities. From there, we define the scope and a practical direction before moving into design and development."
+      },
+      "singleService": {
+        "question": "Can I work with Vista on just one service?",
+        "answer": "Yes. A project can focus on a specific need, such as a website, a UX improvement, or an automation workflow. We can also combine services when that creates a better outcome."
+      },
+      "timeline": {
+        "question": "How long does a project take?",
+        "answer": "Timelines depend on the project's scope, complexity, requirements, and feedback process. After understanding your needs, we can outline realistic milestones and an estimated timeline."
+      },
+      "pricing": {
+        "question": "How much does a project cost?",
+        "answer": "Pricing depends on what needs to be delivered, the complexity involved, and the level of support required. Once the scope is clear, we can discuss an appropriate approach and budget."
+      },
+      "earlyIdea": {
+        "question": "What if I only have an idea, not a detailed plan?",
+        "answer": "That's a perfectly reasonable place to start. We can discuss the problem you're trying to solve, explore possible approaches, and identify the most useful next steps before committing to a larger project."
+      },
+      "contentCreation": {
+        "question": "Can Vista help with content creation?",
+        "answer": "Yes. Depending on your goals and project scope, content support may include website and landing-page copy, SEO-oriented articles, brand messaging, social media content, or editorial planning. We’ll agree on the relevant deliverables before work begins."
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "START A PROJECT",
+    "title": "Have something in mind? Let's make it happen.",
+    "description": "Whether you're building something new, improving what exists, or exploring how AI can help your business, we'd love to hear what you're working on.",
+    "reassurance": "You don't need a complete plan to get started. Tell us what you have in mind, and we'll take it from there.",
+    "closingTitle": "Good things start with a conversation.",
+    "closingDescription": "Not sure about all the details yet? That's okay. Tell us what you have in mind, and we'll take it from there.",
+    "detailsTitle": "First, let's get to know you.",
+    "name": "Full name",
+    "email": "Work email",
+    "company": "Company or organization",
+    "website": "Website URL",
+    "servicesTitle": "What would you like to work on?",
+    "servicesDescription": "Choose as many as you like. We'll use this to understand where we can help.",
+    "services": {
+      "web": "Web Development",
+      "design": "UI/UX Design",
+      "ai": "AI & Automation",
+      "seo": "SEO & Digital Marketing",
+      "consulting": "IT Consulting",
+      "other": "Something Else",
+      "contentCreation": "Content Creation"
+    },
+    "otherService": "What else do you have in mind?",
+    "projectTitle": "Tell us a little about your project.",
+    "projectDescriptionHelp": "A rough idea is enough. We'll help you figure out the next steps.",
+    "projectDescriptionLabel": "What are you trying to build, improve, or solve?",
+    "projectPlaceholder": "Tell us about your idea, the challenge you're facing, or what you'd like to achieve...",
+    "stageTitle": "Where are you in the process?",
+    "stageDescription": "This helps us understand what kind of support would be most useful.",
+    "stages": {
+      "exploring": {
+        "label": "Just exploring",
+        "description": "I have an idea and want to understand the possibilities."
+      },
+      "defining": {
+        "label": "Defining the idea",
+        "description": "I know the problem but need help shaping the solution."
+      },
+      "ready": {
+        "label": "Ready to start",
+        "description": "I have a clear direction and want to begin."
+      },
+      "improving": {
+        "label": "Improving an existing solution",
+        "description": "I want to improve or expand something already built."
+      }
+    },
+    "supportTitle": "What would be most helpful?",
+    "support": {
+      "strategy": "Strategy and planning",
+      "design": "Design and user experience",
+      "development": "Development and implementation",
+      "automation": "Automation and AI integration",
+      "growth": "Growth, SEO, and digital marketing",
+      "ongoing": "Ongoing improvement and support",
+      "unsure": "Not sure yet"
+    },
+    "budgetTitle": "Do you have a budget in mind?",
+    "budgetDescription": "An estimate helps us suggest an approach that fits your needs.",
+    "budgets": {
+      "under5k": "Under €5,000 (editable example)",
+      "5to15k": "€5,000–€15,000 (editable example)",
+      "15to30k": "€15,000–€30,000 (editable example)",
+      "30kplus": "€30,000+ (editable example)",
+      "unsure": "Not sure yet",
+      "preferNot": "Prefer not to say",
+      "custom": "Enter a custom amount"
+    },
+    "budgetCustomLabel": "Your budget",
+    "budgetCustomPlaceholder": "e.g. 2000 USD or 2,000,000 toman",
+    "budgetNote": "Example ranges only, not official Vista pricing. Configure these before launch.",
+    "timelineTitle": "When would you like to get started?",
+    "timelines": {
+      "asap": "As soon as possible",
+      "month": "Within the next month",
+      "oneToThreeMonths": "In 1–3 months",
+      "exploring": "Just exploring for now",
+      "flexible": "No fixed timeline"
+    },
+    "additionalTitle": "Anything else we should know?",
+    "additionalPlaceholder": "Share any additional context, requirements, or questions...",
+    "submit": "Send project inquiry",
+    "submissionNote": "Your details stay in this form. Submission is not available until a secure contact service is configured.",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address.",
+      "url": "Enter a valid URL beginning with http:// or https://.",
+      "summary": "Please review the highlighted fields."
+    },
+    "submissionUnavailable": "Your form is valid, but secure message delivery has not been configured yet. Your information has not been sent.",
+    "footerNavigation": "Footer navigation",
+    "copyright": "All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "Metadata": {
+    "title": "Vista — Web Development, AI, SEO & Content Creation",
+    "description": "Vista helps businesses grow with web development, UI/UX design, AI and automation, SEO and digital marketing, IT consulting, and purposeful content creation.",
+    "keywords": [
+      "Vista",
+      "web development",
+      "UI/UX design",
+      "AI automation",
+      "SEO",
+      "digital marketing",
+      "IT consulting",
+      "content creation",
+      "website copywriting",
+      "SEO content",
+      "social media content"
+    ],
+    "services": [
+      "Web Development",
+      "UI/UX Design",
+      "AI & Automation",
+      "SEO & Digital Marketing",
+      "IT Consulting",
+      "Content Creation"
+    ]
+  },
+  "FromConstructionToVisualExperience": {
+    "eyebrow": "ARCHITECTURAL VISUALIZATION",
+    "title": "From Construction to Visual Experience",
+    "description": "Transform simple construction photos into stunning architectural visuals. From photorealistic interiors and exteriors to immersive 3D animations and cinematic videos, we help bring your architectural vision to life before the project is even complete.",
+    "imageAlt": "Architectural visualization created from a construction site photograph.",
+    "imagePlaceholder": "Add your architectural visualization image path",
+    "services": {
+      "architecturalRenders": {
+        "title": "Architectural Renders",
+        "description": "Photorealistic exterior and interior visualizations that communicate the full potential of a property."
+      },
+      "threeDVisualization": {
+        "title": "3D Visualization",
+        "description": "Detailed architectural visualization that helps clients understand spaces before construction is complete."
+      },
+      "threeDAnimations": {
+        "title": "3D Animations",
+        "description": "Immersive architectural animations and walkthrough experiences that bring spaces to life."
+      },
+      "cinematicVideos": {
+        "title": "Cinematic Videos",
+        "description": "Professional property presentation videos designed for showcasing, promoting, and marketing architectural projects."
+      }
+    }
+  },
+  "FromInputToCampaign": {
+    "eyebrow": "FROM INPUT TO CAMPAIGN",
+    "title": "One product. Multiple creative possibilities.",
+    "description": "Start with a few product photos. We develop the creative direction and turn them into a coordinated set of campaign visuals, lifestyle imagery and short-form videos.",
+    "cta": "Create with Vista",
+    "imageAlt": "A single product image showing the before-and-after creative transformation.",
+    "imagePlaceholder": "Add your before / after image URL",
+    "visualLabel": "THE CREATIVE TRANSFORMATION"
+  },
+  "SelectedWorks2": {
+    "eyebrow": "SELECTED WORKS",
+    "title": "A glimpse of what we create.",
+    "description": "Explore a selection of Vista's visual storytelling and creative work, brought to life through motion and detail.",
+    "openVideo": "Play selected work {number}",
+    "closeVideo": "Close video",
+    "dialogLabel": "Selected work {number}",
+    "playPreview": "Play preview"
+  }
+}
