@@ -7,11 +7,8 @@ import type { AppLocale } from "@/i18n/routing";
 import { usePathname, useRouter } from "@/i18n/navigation";
 
 const languages: { locale: AppLocale; label: string }[] = [
-  { locale: "en", label: "EN" },
   { locale: "fa", label: "FA" },
-  { locale: "de", label: "DE" },
-  { locale: "it", label: "IT" },
-  { locale: "es", label: "ES" },
+  { locale: "ar", label: "AR" },
 ];
 
 export function LanguageSwitcher() {

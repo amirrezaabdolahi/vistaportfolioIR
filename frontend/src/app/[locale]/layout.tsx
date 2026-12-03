@@ -99,35 +99,17 @@ const inter = localFont({
 });
 
 const localeMetadata = {
-  en: {
-    title: "Vista | Creative Content & Digital Experiences",
-    description:
-      "We create compelling visual content, cinematic videos, creative campaigns, and digital experiences that help brands stand out and grow.",
-    ogLocale: "en_US",
-  },
   fa: {
     title: "ویستا | تولید محتوای خلاقانه و راهکارهای دیجیتال",
     description:
       "ویستا با تولید محتوای حرفه‌ای، ویدیوهای سینمایی و کمپین‌های خلاقانه به برندها کمک می‌کند متمایز دیده شوند و رشد کنند.",
     ogLocale: "fa_IR",
   },
-  de: {
-    title: "Vista | Kreative Inhalte & Digitale Erlebnisse",
+  ar: {
+    title: "فيستا | صناعة المحتوى الإبداعي والحلول الرقمية",
     description:
-      "Wir erstellen hochwertige visuelle Inhalte, cineastische Videos und kreative Kampagnen, die Marken sichtbar machen und wachsen lassen.",
-    ogLocale: "de_DE",
-  },
-  it: {
-    title: "Vista | Contenuti Creativi ed Esperienze Digitali",
-    description:
-      "Creiamo contenuti visivi di qualità, video cinematografici e campagne creative per aiutare i brand a distinguersi e crescere.",
-    ogLocale: "it_IT",
-  },
-  es: {
-    title: "Vista | Contenido Creativo y Experiencias Digitales",
-    description:
-      "Creamos contenido visual de calidad, vídeos cinematográficos y campañas creativas para ayudar a las marcas a destacar y crecer.",
-    ogLocale: "es_ES",
+      "تساعد فيستا العلامات التجارية على التميّز والنمو من خلال صناعة محتوى احترافي، وفيديوهات سينمائية، وحملات إبداعية.",
+    ogLocale: "ar_AR",
   },
 } as const;
 
@@ -157,12 +139,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: `/${locale}`,
       languages: {
-        en: "/en",
         fa: "/fa",
-        de: "/de",
-        it: "/it",
-        es: "/es",
-        "x-default": "/en",
+        ar: "/ar",
+        "x-default": "/fa",
       },
     },
 
@@ -212,7 +191,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   setRequestLocale(locale);
 
   const messages = await getMessages();
-  const isRtl = locale === "fa";
+  const isRtl = locale === "fa" || locale === "ar";
 
   return (
     <html
